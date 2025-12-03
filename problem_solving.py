@@ -1,3 +1,15 @@
+# return sum of an array with positive number
+Sum of positive
+Python:
+def positive_sum(arr):
+    sum = 0
+    for n in arr:
+        if n > 0:
+            sum += n
+    return sum
+# -----------------------------------------------------------------------
+
+
 # Convert number to reversed array of digits
 def digitize(n):
     return list(map(int, str(n)[::-1]))
