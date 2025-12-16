@@ -1,3 +1,40 @@
+#Transportation on vacation
+def rental_car_cost(d):
+    base_cost = 40
+    total = d * base_cost
+    if d >= 7:
+        total = total - 50
+    elif d >= 3:
+        total = total - 20
+    return total
+    
+#How good are you really?
+def better_than_average(class_points, your_points):
+    return True if your_points > sum(class_points)/len(class_points) else False
+
+#You Can't Code Under Pressure #1
+def double_integer(i):
+    return 2*i
+
+#Find the smallest integer in the array
+def find_smallest_int(arr):
+    return min(arr)
+
+#Sum Arrays
+Python:
+def sum_array(a):
+    return sum(a) if a else 0
+
+#Calculate average
+def find_average(numbers):
+    sum = 0
+    if not numbers:
+        return 0
+    else:
+        for n in numbers:
+            sum += n
+    return sum /len(numbers)
+
 # return sum of an array with positive number
 Sum of positive
 Python:
